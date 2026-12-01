@@ -2,7 +2,7 @@
 
 Trajectory CoPilot is a research prototype for translating natural-language orbital-operations requests into explicit trajectory problems, deterministic physics calculations, and independently checked operator-facing results. The idea is to program an agentic AI framework that could be use-able in an operational setting, rather than just using agents for research/development. This means time is of the essence and deterministic measures must show what tools/information the agents accessed in order to produce a result.
 
-The recovered baseline contains:
+The baseline contains:
 
 - Pi skills under `.pi/skills/`
 - controlled physics material in `reference/SOURCE.md`
@@ -17,6 +17,17 @@ The recovered baseline contains:
 My final project presentation is accessible via Canva here: https://canva.link/rdqaq45rxhae2ey
 - this presentation shows the framework used by the agent within each problem set-up
 
+## Project Details
+Other folders include useful looks into the development of this project:
+- `artifacts` holds different runs, visuals from these runs, and evaluations I used to test the framework and source code
+- `backlog` holds the break-up of tasks used throughout the semester to iterate upon the project
+- `docs` includes an array of markdown files used during various times in the semester to implement many parts of the project and allowed for restarting sessions within pi so agents could refer to these files
+- `evidence` was used during a check of my source code against a trusted, but deprecated, poliastro code base for astrodynamics calculations
+- `examples` was used at the beginning of the semester to test the framework and wasn't used much later on, however, provided a useful first verification run without a sandbox
+- `research` was used to gather a corpus of open source GMAT code examples for a subagent to review/check against throughout the typical flow
+- `scripts` are accessed by various pi tools in order to run the source code and access GMAT correctly
+- `site` allows the recorded demos to be available at the link below
+  
 ## Recorded rendezvous demo
 
 Open the [recorded rendezvous demo on GitHub Pages](https://annarich00.github.io/trajectory-copilot/) or, after cloning, open [`site/demo-visualization-pipeline.html`](site/demo-visualization-pipeline.html) directly. It replays three recorded rendezvous cases without a server or API key.
