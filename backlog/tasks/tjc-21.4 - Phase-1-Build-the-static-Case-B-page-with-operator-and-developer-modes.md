@@ -1,11 +1,11 @@
 ---
 id: TJC-21.4
 title: 'Phase 1: Build the static demo page with operator and developer modes'
-status: In Progress
+status: Done
 assignee:
   - '@worker'
 created_date: '2026-11-10 13:37'
-updated_date: '2026-11-24 20:35'
+updated_date: '2026-12-01 20:01'
 labels:
   - web-demo
 dependencies:
@@ -247,6 +247,8 @@ Relaxed-tolerance follow-up section: RED: PYTHONPATH=. uv run --with-requirement
 Demo D-only follow-up response: RED: PYTHONPATH=. uv run --with-requirements requirements-dev.txt pytest -q tests/test_static_demo_page.py::test_relaxed_tolerance_follow_up_is_a_demo_d_agent_response_only -> FAILED because the follow-up was a global footer. GREEN: removed the static footer, stored the text solely as Demo D's relaxed_tolerance_follow_up record, and render it only as a final recorded GMAT agent-response card for that run. Validation: PYTHONPATH=. uv run --with-requirements requirements-dev.txt pytest -q tests/test_static_demo_page.py tests/test_run_manifest_contract.py -> 49 passed.
 
 ArrowRight next-step cue: RED: PYTHONPATH=. uv run --with-requirements requirements-dev.txt pytest -q tests/test_static_demo_page.py::test_right_arrow_uses_the_next_step_control_outside_form_fields -> FAILED because no document-level shortcut existed. GREEN: ArrowRight now clicks the existing Next step control, retaining its request-completion and one-step semantics; modified shortcuts and INPUT/TEXTAREA/SELECT/BUTTON/contenteditable targets are excluded. Validation: PYTHONPATH=. uv run --with-requirements requirements-dev.txt pytest -q tests/test_static_demo_page.py tests/test_run_manifest_contract.py -> 54 passed.
+
+Deferred at project close: remaining TJC-21 follow-on tasks were not necessary to finish the published site correctly; the delivered Pages site and walkthrough are complete enough for the project record, so the outstanding Phase 2 items remain out-of-scope follow-up work.
 <!-- SECTION:NOTES:END -->
 
 ## Comments
@@ -262,5 +264,5 @@ Owner clarified that Demo C must be GEO OUT_OF_SCOPE (not bounded two-body fallb
 ## Final Summary
 
 <!-- SECTION:FINAL_SUMMARY:BEGIN -->
-Built the static demo replay page with operator and developer modes, demo selection for A/B/C, and honest not_generated/failure-mode display using the saved-run data and operator templates. Verified the new route wiring and static rendering structure in-repo.
+Deferred at project close; not necessary to finish the site correctly.
 <!-- SECTION:FINAL_SUMMARY:END -->

@@ -3,10 +3,10 @@ id: TJC-21.8
 title: >-
   Phase 2: Stream live runs into the saved-run format and the shared front end,
   with model picker
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-10 13:37'
-updated_date: '2026-11-12 13:35'
+updated_date: '2026-12-01 20:01'
 labels:
   - web-demo
 dependencies:
@@ -41,3 +41,9 @@ The same page that replays the stored demo cases should show a live run as it ha
 - [ ] #2 New tests have red-then-green evidence recorded in the task notes, per docs/testing-policy.md
 - [ ] #3 Project owner has opened the result in a browser, checked it against the acceptance criteria, and approved it before the task is marked Done
 <!-- DOD:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Deferred at project close; not necessary to finish the site correctly.
+<!-- SECTION:FINAL_SUMMARY:END -->

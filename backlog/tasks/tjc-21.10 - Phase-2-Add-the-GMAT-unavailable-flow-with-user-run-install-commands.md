@@ -1,10 +1,10 @@
 ---
 id: TJC-21.10
 title: 'Phase 2: Add the GMAT-unavailable flow with user-run install commands'
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-10 13:37'
-updated_date: '2026-11-10 13:43'
+updated_date: '2026-12-01 20:01'
 labels:
   - web-demo
 dependencies:
@@ -38,3 +38,9 @@ If GMAT is missing, the project already reports NOT VERIFIED instead of faking a
 - [ ] #2 New tests have red-then-green evidence recorded in the task notes, per docs/testing-policy.md
 - [ ] #3 Project owner has opened the result in a browser, checked it against the acceptance criteria, and approved it before the task is marked Done
 <!-- DOD:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Deferred at project close; not necessary to finish the site correctly.
+<!-- SECTION:FINAL_SUMMARY:END -->

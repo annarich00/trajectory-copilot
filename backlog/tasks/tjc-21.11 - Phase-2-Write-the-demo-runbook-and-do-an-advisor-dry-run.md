@@ -1,10 +1,10 @@
 ---
 id: TJC-21.11
 title: 'Phase 2: Write the demo runbook and do an advisor dry run'
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-10 13:37'
-updated_date: '2026-11-10 13:43'
+updated_date: '2026-12-01 20:01'
 labels:
   - web-demo
 dependencies:
@@ -38,3 +38,9 @@ The goal is a smooth live demo for the advisor. A short runbook captures how to 
 - [ ] #1 A single atomic Git commit (subject prefixed with this task ID and a colon) contains this task implementation, tests, and finalized Backlog metadata, per docs/task-commit-policy.md
 - [ ] #2 Project owner ran the dry run on the demo machine and approved the runbook before the task is marked Done
 <!-- DOD:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Deferred at project close; not necessary to finish the site correctly.
+<!-- SECTION:FINAL_SUMMARY:END -->

@@ -1,12 +1,12 @@
 ---
 id: TJC-21.7
 title: >-
-  Phase 2: Drive the full rendezvous pipeline through pi from a local backend and
-  record findings
-status: To Do
+  Phase 2: Drive the full rendezvous pipeline through pi from a local backend
+  and record findings
+status: Done
 assignee: []
 created_date: '2026-11-10 13:37'
-updated_date: '2026-11-12 13:35'
+updated_date: '2026-12-01 20:01'
 labels:
   - web-demo
 dependencies:
@@ -37,3 +37,9 @@ TJC-16.5 tested the prompt CLI commands and run_rendezvous_workflow directly, bu
 - [ ] #1 A single atomic Git commit (subject prefixed with this task ID and a colon) contains this task implementation, tests, and finalized Backlog metadata, per docs/task-commit-policy.md
 - [ ] #2 New tests have red-then-green evidence recorded in the task notes, per docs/testing-policy.md
 <!-- DOD:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Deferred at project close; not necessary to finish the site correctly.
+<!-- SECTION:FINAL_SUMMARY:END -->

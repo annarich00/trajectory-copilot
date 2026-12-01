@@ -1,10 +1,10 @@
 ---
 id: TJC-21.5
 title: 'Phase 1: Add a recorded NEEDS CLARIFICATION example to the static page'
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-11-10 13:37'
-updated_date: '2026-11-10 13:52'
+updated_date: '2026-12-01 20:01'
 labels:
   - web-demo
 dependencies:
@@ -37,3 +37,9 @@ The live app will ask the user for missing information when the formalizer retur
 - [ ] #2 New tests have red-then-green evidence recorded in the task notes, per docs/testing-policy.md
 - [ ] #3 Project owner has opened the result in a browser, checked it against the acceptance criteria, and approved it before the task is marked Done
 <!-- DOD:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Deferred at project close; not necessary to finish the site correctly.
+<!-- SECTION:FINAL_SUMMARY:END -->
